@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koleksi Tugas Saya</title>
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#4f46e5">
+    <meta name="description" content="Aplikasi untuk mengumpulkan dan mengelola tugas sekolah dengan mudah">
+    <link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIktvbGVrc2kgVHVnYXMgU2F5YSIsCiAgInNob3J0X25hbWUiOiAiVHVnYXMgU2F5YSIsCiAgImRlc2NyaXB0aW9uIjogIkFwbGlrYXNpIHVudHVrIG1lbmdlbXB1bGthbiBkYW4gbWVuZ2Vsb2xhIHR1Z2FzIHNla29sYWggZGVuZ2FuIG11ZGFoIiwKICAic3RhcnRfdXJsIjogIi8iLAogICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLAogICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNmZmZmZmYiLAogICJ0aGVtZV9jb2xvciI6ICIjNGY0NmU1IiwKICAiaWNvbnMiOiBbCiAgICB7CiAgICAgICJzcmMiOiAiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxQSE4yWnlCM2FXUjBhRDBpTWpRaUlHaGxhV2RvZEQwaU1qUWlJSFpwWlhkQ2IzZzlJakFnTUNBeU5DQXlOQ0lnWm1sc2JEMGlJelEzTkRabE5TSWdlRzFzYm5NOUltaDBkSEE2THk5M2QzY3Vkek11YjNKbkx6SXdNREF2YzNabklqNEtJQ0E4Y0dGMGFDQmtQU0pOTVRrc016SklOVU0wTGpFc015QXpMamc1TERNZ015QTFWakU1UVRJc01pQXdMREFzTUNBMUxESXhTREU1UVRJc01pQXdMREFzTUNBeU1DQTJWRDR2VERFMExESWdTRFpCTWl3eUlEQXNNQ3d3SURRc05GWXlNRUV5TERJZ01Dd3dMREFnTmlzeUlERklNVGxXTXpwSU1UZ1dNVGxJTjFZMlNERTRWakl3U0RkV01UbGFJaUF2UGdvZ0lEeHdZWFJvSUdROUlrMHhOQ3d5U0RaQk1pd3lJREFzTUN3d0lEUXNORll5TUVFeUxESWdNQ3d3TERBc01pdzJTREU0UVRJc01pQXdMREFzTUNBeU1Dd3lNRlk4VERFMExESWdXbTB3TERSb01UZFdNVGxJTjFZMFNERTBWamxJTVRoV01qQmFJaUF2UGdvOEwzTjJaejQ9IiwKICAgICAgInNpemVzIjogIjI0eDI0IiwKICAgICAgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCIKICAgIH0sCiAgICB7CiAgICAgICJzcmMiOiAiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxQSE4yWnlCM2FXUjBhRDBpTVRJNElpQm9aV2xuYUhROUlqRXlPQ0lnZG1sbGQwSnZlRDBpTUNBd0lERXlPQ0F4TWpnaUlHWnBiR3c5SWlNME56UTJaVFVpSUhodGJHNXpQU0pvZEhSd09pOHZkM2QzTG5jekxtOXlaeTh5TURBd0wzTjJaeUlnZUcxc2JuTTZlR3hwYm1zOUltaDBkSEE2THk5M2QzY3Vkek11YjNKbkx6RTVPVGs2ZUd4cGJtc2lQZ29nSUR4eVpXTjBJSGRwWkhSb1BTSXhNamdpSUdobGFXZG9kRDBpTVRJNElpQm1hV3hzUFNJak5EYzBObVUxSWk4K0NpQWdQSEJoZEdnZ1pEMGlUVGsxTERNZ1NEY3lRVEVzTVNBd0xEQXNNQ0EzTERJZ1ZqRTVRVEVzTVNBd0xEQXNNQ0EzTERJeElIZ3lNRGdnVmpRZ1NEY3lWall1TkVneE1qZ3VObFl4T1M0eVNERTVWakl4U0RJd1ZqUklNVFV1TmxZelNEa3VObFl4T1M0eVNERTVWakl4V2lJZ1ptbHNiRDBpSXpabU5qWm1OaUl2UGdvZ0lEeHdZWFJvSUdROUlrMHhNVGtzTXlCSU5VTXpMamc1TERNZ015QXpMamc1TERNZ05WWXlNRUV6TGpnNUxETXNNakF1TVN3eklERTVMRE5JTlVFekxqZzVMRE1zTXl3ekxqZzVMRE1zTWlBMFZqSXdXaUlnWm1sc2JEMGlJelJtTkRabE5TSXZQZ29nSUR4d1lYUm9JR1E5SWsweE1Ua3NNVGxJTlVNekxqZzVMREU1TERJd0xqRXNNVGtnTVRrc016SklOVUV6TGpnNUxERTVMRE1zTVRrc016SXNNVGtnTVRsV05WTXpMamc1TERFNUxETXNNVGtzTXlBeklERTVXaUlnWm1sc2JEMGlJelJtTkRabE5TSXZQZ29nSUR4d1lYUm9JR1E5SWsweE1Ua3NNVGxJTlVNekxqZzVMREU1TERJd0xqRXNNVGtnTVRrc016SklOVUV6TGpnNUxERTVMRE1zTVRrc016SXNNVGtnTVRsV05WTXpMamc1TERFNUxETXNNVGtzTXlBeklERTVXaUlnWm1sc2JEMGlJelJtTkRabE5TSXZQZ284TDNOMlp6ND0iLAogICAgICAic2l6ZXMiOiAiMTI4eDEyOCIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiCiAgICB9LAogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjNhV1IwYUQwaU5URXlJaUJvWldsbmFIUTlJalV4TWlJZ2RtbGxkMEp2ZUQwaU1DQXdJRFV4TWlBMU1USWlJR1pwYkd3OUlpTTBOelEyWlRVaUlIaHRiRzV6UFNKb2RIUndPaTh2ZDNkM0xuY3pMbTl5Wnk4eU1EQXdMM04yWnlJZ2VHMXNibk02ZUd4cGJtczlJbWgwZEhBNkx5OTNkM2N1ZHpNdWIzSm5MekU1T1RrdGVHeHBibXNpUGdvZ0lEeHlaV04wSUhkcFpIUm9QU0kxTVRJaUlHaGxhV2RvZEQwaU5URXlJaUJtYVd4c1BTSWpORGMwTm1VMUlpOCtDaUFnUEhCaGRHZ2daRDBpVFRJMU5pd3pTRGN5UVRFc01TQXdMREFzTUNBM0xESWdWakU1UVRFc01TQXdMREFzTUNBM0xESXhTREU1UVRFc01TQXdMREFzTUNBeU1Dd3lNRlk4VERFMExESWdTRGN5VmpZdU5FZ3hNamd1TmxZeE9TNUlTREU1VmpJeFNESXdWalJJTVRVdU5sWXpTRGt1TmxZeE9TNUlTREU1VmpJeFdpSWdabWxzYkQwaUl6Wm1OalptTmlJdlBnb2dJRHh3WVhSb0lHUTlJazB4TVRrc016SklOVU16TGpnNUxETWdNeUF6TGpnNUxETWdOVll5TUVFekxqZzVMRE1zTWpBdU1Td3pJREU1TERNZ1NEVkJNeTQ0T1N3eklETXNNeTQ0T1N3eklESWdORll5TUZvaUlHWnBiR3c5SWlNMFpqUTJaVFVpTHo0S0lDQThjR0YwYUNCa1BTSk5NVEU1TERFNVNEVkRNeTQ0T1N3eE9TQXlNQzR4TERFNUlERTVMRE16U0RWQk15NDRPU3d4T1NBekxERTVMRE16TERFNUxERTVWalZUTXk0NE9Td3hPU0F6TERFNUxETXNNVGtzTXlBeklERTVXaUlnWm1sc2JEMGlJelJtTkRabE5TSXZQZ29nSUR4d1lYUm9JR1E5SWsweE1Ua3NNVGxJTlVNekxqZzVMREU1TERJd0xqRXNNVGtnTVRrc016SklOVUV6TGpnNUxERTVMRE1zTVRrc016SXNNVGtnTVRsV05WTXpMamc1TERFNUxETXNNVGtzTXlBeklERTVXaUlnWm1sc2JEMGlJelJtTkRabE5TSXZQZ284TDNOMlp6ND0iLAogICAgICAic2l6ZXMiOiAiNTEyeDUxMiIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiCiAgICB9CiAgXQp9">
+    
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgdmlld0JveD0iMCAwIDEyOCAxMjgiIGZpbGw9IiM0NzQ2ZTUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIGZpbGw9IiM0NzQ2ZTUiLz4KICA8cGF0aCBkPSJNOTUsMzIgSDcyQTEsMSAwLDAsMCA3MSwyIFYxOUExLDEgMCwwLDAgNzIsMjEgSDk1QTEsMSAwLDAsMCA5NiwyMCBWNDQgSDcyVjYuNEgxMjguNlYxOS4ySDE5VjIxSDIwVjRIMTUuNlYzSDkuNlYxOS4ySDE5VjIxWiIgZmlsbD0iIzY2NjY2NiIvPgogIDxwYXRoIGQ9Ik0xMTksMzIgSDVDMy44OSwzIDMsMy44OSAzLDVWMjBBMy44OSwzIDIwLjEsMyAxOSwzSDVBMy44OSwzIDMsMy44OSAzLDIgVjIwWm0wLDRoMTdWMTlINVY0SDE0VjlIMThWMjBaIiBmaWxsPSIjNGY0NmU1Ii8+CiAgPHBhdGggZD0iTTExOSwxOSBINUMzLjg5LDE5IDIwLjEsMTkgMTksMzIgSDVBMy44OSwxOSAzLDE5LDMgMyw5IDE5VjVTMy44OSwxOSAzLDE5LDMgMyAxOVoiIGZpbGw9IiM0ZjQ2ZTUiLz4KICA8cGF0aCBkPSJNMTE5LDE5IEg1QzMuODksMTkgMjAuMSwxOSAxOSwzMiBINUEzLjg5LDE5IDMsMTksMyAzLDkgMTlWNVMzLjg5LDE5IDMsMTksMyAzIDE5WiIgZmlsbD0iIzRmNDZlNSIvPgo8L3N2Zz4=">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .file-drop-zone {
+            transition: all 0.3s ease;
+        }
+        .file-drop-zone.dragover {
+            background-color: #dbeafe;
+            border-color: #3b82f6;
+        }
+        .task-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .task-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .icon {
+            width: 20px;
+            height: 20px;
+            display: inline-block;
+        }
+        .icon-lg {
+            width: 32px;
+            height: 32px;
+        }
+        .icon-xl {
+            width: 48px;
+            height: 48px;
+        }
+        @media (max-width: 640px) {
+            .mobile-stack {
+                flex-direction: column;
+            }
+            .mobile-full {
+                width: 100%;
+            }
+        }
+        .install-prompt {
+            animation: slideUp 0.3s ease-out;
+        }
+        @keyframes slideUp {
+            from {
+                transform: translateY(100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body class="h-full bg-gradient-to-br from-blue-50 to-indigo-100 font-sans">
+    <div class="min-h-full">
+        <header class="bg-white shadow-sm border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div class="flex-1">
+                        <div class="flex items-center gap-3 mb-2">
+                            <svg class="icon-lg text-indigo-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                            </svg>
+                            <h1 class="text-2xl sm:text-3xl font-bold text-gray-900">Koleksi Tugas Saya</h1>
+                        </div>
+                        <p class="text-gray-600 text-sm sm:text-base">Kumpulkan dan kelola semua tugas yang sudah selesai</p>
+                    </div>
+                    <div class="text-center sm:text-right bg-indigo-50 rounded-lg p-3 sm:p-4 min-w-[120px]">
+                        <p class="text-xs sm:text-sm text-gray-500 mb-1">Total Tugas</p>
+                        <p class="text-xl sm:text-2xl font-bold text-indigo-600" id="taskCount">0</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <!-- Upload Section -->
+            <div class="bg-white rounded-xl shadow-lg p-4 sm:p-6 mb-6 sm:mb-8">
+                <div class="flex items-center gap-2 mb-4 sm:mb-6">
+                    <svg class="icon text-indigo-600" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/>
+                    </svg>
+                    <h2 class="text-lg sm:text-xl font-semibold text-gray-800">Upload Tugas Baru</h2>
+                </div>
+                
+                <form id="taskForm" class="space-y-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="taskTitle" class="block text-sm font-medium text-gray-700 mb-2">Judul Tugas</label>
+                            <input type="text" id="taskTitle" name="taskTitle" required
+                                   class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                                   placeholder="Masukkan judul tugas...">
+                        </div>
+                        <div>
+                            <label for="taskSubject" class="block text-sm font-medium text-gray-700 mb-2">Mata Pelajaran</label>
+                            <input type="text" id="taskSubject" name="taskSubject" required
+                                   class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                                   placeholder="Contoh: Matematika, Bahasa Indonesia...">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="taskDescription" class="block text-sm font-medium text-gray-700 mb-2">Deskripsi (Opsional)</label>
+                        <textarea id="taskDescription" name="taskDescription" rows="3"
+                                  class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                                  placeholder="Tambahkan catatan atau deskripsi tugas..."></textarea>
+                    </div>
+
+                    <!-- File Upload Zone -->
+                    <div class="file-drop-zone border-2 border-dashed border-gray-300 rounded-lg p-6 sm:p-8 text-center bg-gray-50"
+                         id="dropZone">
+                        <div class="space-y-4">
+                            <svg class="icon-xl mx-auto text-gray-400" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/>
+                            </svg>
+                            <div>
+                                <p class="text-base sm:text-lg font-medium text-gray-700">Drag & drop file di sini</p>
+                                <p class="text-xs sm:text-sm text-gray-500">atau pilih opsi di bawah</p>
+                            </div>
+                            <input type="file" id="fileInput" name="taskFile" multiple
+                                   class="hidden">
+                            <input type="file" id="cameraInput" accept="image/*" capture="environment" class="hidden">
+                            
+                            <div class="flex flex-col sm:flex-row gap-2 sm:gap-3 justify-center">
+                                <button type="button" onclick="document.getElementById('fileInput').click()"
+                                        class="bg-indigo-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-lg hover:bg-indigo-700 transition-colors flex items-center justify-center gap-2 text-sm sm:text-base">
+                                    <svg class="icon text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M6,2A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2H6M6,4H13V9H18V20H6V4Z"/>
+                                    </svg>
+                                    Pilih File
+                                </button>
+                                <button type="button" onclick="document.getElementById('cameraInput').click()"
+                                        class="bg-green-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-lg hover:bg-green-700 transition-colors flex items-center justify-center gap-2 text-sm sm:text-base">
+                                    <svg class="icon text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M4,4H7L9,2H15L17,4H20A2,2 0 0,1 22,6V18A2,2 0 0,1 20,20H4A2,2 0 0,1 2,18V6A2,2 0 0,1 4,4M12,7A5,5 0 0,0 7,12A5,5 0 0,0 12,17A5,5 0 0,0 17,12A5,5 0 0,0 12,7M12,9A3,3 0 0,1 15,12A3,3 0 0,1 12,15A3,3 0 0,1 9,12A3,3 0 0,1 12,9Z"/>
+                                    </svg>
+                                    Ambil Foto
+                                </button>
+                                <button type="button" onclick="openCameraModal()"
+                                        class="bg-purple-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-lg hover:bg-purple-700 transition-colors flex items-center justify-center gap-2 text-sm sm:text-base">
+                                    <svg class="icon text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M17,9H15L13,7H11L9,9H7A1,1 0 0,0 6,10V18A1,1 0 0,0 7,19H17A1,1 0 0,0 18,18V10A1,1 0 0,0 17,9M12,17A4,4 0 0,1 8,13A4,4 0 0,1 12,9A4,4 0 0,1 16,13A4,4 0 0,1 12,17M12,11A2,2 0 0,0 10,13A2,2 0 0,0 12,15A2,2 0 0,0 14,13A2,2 0 0,0 12,11Z"/>
+                                    </svg>
+                                    Kamera Live
+                                </button>
+                            </div>
+                            <p class="text-xs text-gray-400">Semua jenis file dapat diupload</p>
+                        </div>
+                    </div>
+
+                    <!-- Selected Files Display -->
+                    <div id="selectedFiles" class="hidden">
+                        <h3 class="text-sm font-medium text-gray-700 mb-2">File yang dipilih:</h3>
+                        <div id="fileList" class="space-y-2"></div>
+                    </div>
+
+                    <button type="submit" class="w-full bg-green-600 text-white py-3 px-6 rounded-lg hover:bg-green-700 transition-colors font-medium flex items-center justify-center gap-2">
+                        <svg class="icon text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/>
+                        </svg>
+                        Simpan Tugas
+                    </button>
+                </form>
+            </div>
+
+            <!-- Tasks Display -->
+            <div class="bg-white rounded-xl shadow-lg p-4 sm:p-6">
+                <div class="flex items-center gap-2 mb-4 sm:mb-6">
+                    <svg class="icon text-indigo-600" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M7,7H17V9H7V7M7,11H17V13H7V11M7,15H17V17H7V15Z"/>
+                    </svg>
+                    <h2 class="text-lg sm:text-xl font-semibold text-gray-800">Daftar Tugas</h2>
+                </div>
+                
+                <!-- Filter and Search -->
+                <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-4 sm:mb-6">
+                    <div class="flex-1">
+                        <div class="relative">
+                            <svg class="icon absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9.5,3A6.5,6.5 0 0,1 16,9.5C16,11.11 15.41,12.59 14.44,13.73L14.71,14H15.5L20.5,19L19,20.5L14,15.5V14.71L13.73,14.44C12.59,15.41 11.11,16 9.5,16A6.5,6.5 0 0,1 3,9.5A6.5,6.5 0 0,1 9.5,3M9.5,5C7,5 5,7 5,9.5C5,12 7,14 9.5,14C12,14 14,12 14,9.5C14,7 12,5 9.5,5Z"/>
+                            </svg>
+                            <input type="text" id="searchInput" placeholder="Cari tugas..."
+                                   class="w-full pl-10 pr-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 text-sm sm:text-base">
+                        </div>
+                    </div>
+                    <select id="subjectFilter" class="px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 text-sm sm:text-base min-w-[200px]">
+                        <option value="">Semua Mata Pelajaran</option>
+                    </select>
+                </div>
+
+                <!-- Tasks Grid -->
+                <div id="tasksContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+                    <div class="text-center py-8 sm:py-12 col-span-full">
+                        <svg class="icon-xl mx-auto text-gray-300 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/>
+                        </svg>
+                        <p class="text-gray-500 text-base sm:text-lg mb-2">Belum ada tugas yang diupload</p>
+                        <p class="text-gray-400 text-xs sm:text-sm">Upload tugas pertama Anda di atas!</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Preview Modal -->
+    <div id="previewModal" class="fixed inset-0 bg-black bg-opacity-75 z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-4xl w-full max-h-[90vh] overflow-hidden">
+            <div class="p-4 sm:p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="flex items-center gap-2">
+                        <svg class="icon text-blue-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17M12,4.5C7,4.5 2.73,7.61 1,12C2.73,16.39 7,19.5 12,19.5C17,19.5 21.27,16.39 23,12C21.27,7.61 17,4.5 12,4.5Z"/>
+                        </svg>
+                        <h3 class="text-lg sm:text-xl font-semibold text-gray-800" id="previewTitle">Preview File</h3>
+                    </div>
+                    <button onclick="closePreviewModal()" class="text-gray-500 hover:text-gray-700 p-1">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="max-h-[70vh] overflow-auto">
+                    <img id="previewImage" class="w-full h-auto rounded-lg" 
+                         style="display: none;">
+                    <div id="previewError" class="text-center py-8 text-gray-500" style="display: none;">
+                        <svg class="icon-xl mx-auto text-gray-300 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M13,13H11V7H13M13,17H11V15H13M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z"/>
+                        </svg>
+                        <p>File tidak dapat ditampilkan</p>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center mt-4 pt-4 border-t">
+                    <button onclick="closePreviewModal()" 
+                            class="bg-gray-600 text-white px-6 py-2 rounded-lg hover:bg-gray-700 transition-colors flex items-center gap-2">
+                        <svg class="icon text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"/>
+                        </svg>
+                        Kembali
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Modal -->
+    <div id="fullscreenModal" class="fixed inset-0 bg-black z-60 hidden flex items-center justify-center">
+        <div class="relative w-full h-full flex items-center justify-center p-4">
+            <!-- Close Button -->
+            <button onclick="closeFullscreenModal()" 
+                    class="absolute top-4 right-4 z-10 bg-black bg-opacity-50 text-white p-3 rounded-full hover:bg-opacity-70 transition-all">
+                <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/>
+                </svg>
+            </button>
+            
+            <!-- Back Button -->
+            <button onclick="closeFullscreenModal()" 
+                    class="absolute top-4 left-4 z-10 bg-black bg-opacity-50 text-white px-4 py-3 rounded-lg hover:bg-opacity-70 transition-all flex items-center gap-2">
+                <svg class="icon text-white" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"/>
+                </svg>
+                <span class="hidden sm:inline">Kembali</span>
+            </button>
+            
+            <!-- Zoom Controls -->
+            <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 z-10 flex gap-2">
+                <button onclick="zoomOut()" 
+                        class="bg-black bg-opacity-50 text-white p-3 rounded-full hover:bg-opacity-70 transition-all">
+                    <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M15.5,14H14.71L14.43,13.73C15.41,12.59 16,11.11 16,9.5A6.5,6.5 0 0,0 9.5,3A6.5,6.5 0 0,0 3,9.5A6.5,6.5 0 0,0 9.5,16C11.11,16 12.59,15.41 13.73,14.43L14,14.71V15.5L20.5,22L22,20.5L15.5,14M9.5,14C7,14 5,12 5,9.5C5,7 7,5 9.5,5C12,5 14,7 14,9.5C14,12 12,14 9.5,14M7,9H12V10H7V9Z"/>
+                    </svg>
+                </button>
+                <button onclick="resetZoom()" 
+                        class="bg-black bg-opacity-50 text-white px-4 py-3 rounded-lg hover:bg-opacity-70 transition-all text-sm">
+                    Reset
+                </button>
+                <button onclick="zoomIn()" 
+                        class="bg-black bg-opacity-50 text-white p-3 rounded-full hover:bg-opacity-70 transition-all">
+                    <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M15.5,14H14.71L14.43,13.73C15.41,12.59 16,11.11 16,9.5A6.5,6.5 0 0,0 9.5,3A6.5,6.5 0 0,0 3,9.5A6.5,6.5 0 0,0 9.5,16C11.11,16 12.59,15.41 13.73,14.43L14,14.71V15.5L20.5,22L22,20.5L15.5,14M9.5,14C7,14 5,12 5,9.5C5,7 7,5 9.5,5C12,5 14,7 14,9.5C14,12 12,14 9.5,14M10,7H9V9H7V10H9V12H10V10H12V9H10V7Z"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Image Container -->
+            <div class="w-full h-full overflow-auto" id="fullscreenContainer">
+                <img id="fullscreenImage" class="max-w-none transition-transform duration-200 cursor-move" 
+                     style="min-width: 100%; min-height: 100%; object-fit: contain;">
+            </div>
+        </div>
+    </div>
+
+    <!-- Camera Modal -->
+    <div id="cameraModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-2xl w-full max-h-[90vh] overflow-hidden">
+            <div class="p-4 sm:p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="flex items-center gap-2">
+                        <svg class="icon text-purple-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M4,4H7L9,2H15L17,4H20A2,2 0 0,1 22,6V18A2,2 0 0,1 20,20H4A2,2 0 0,1 2,18V6A2,2 0 0,1 4,4M12,7A5,5 0 0,0 7,12A5,5 0 0,0 12,17A5,5 0 0,0 17,12A5,5 0 0,0 12,7M12,9A3,3 0 0,1 15,12A3,3 0 0,1 12,15A3,3 0 0,1 9,12A3,3 0 0,1 12,9Z"/>
+                        </svg>
+                        <h3 class="text-lg sm:text-xl font-semibold text-gray-800">Ambil Foto Tugas</h3>
+                    </div>
+                    <button onclick="closeCameraModal()" class="text-gray-500 hover:text-gray-700 p-1">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="relative bg-gray-100 rounded-lg overflow-hidden" style="aspect-ratio: 4/3;">
+                        <video id="cameraVideo" class="w-full h-full object-cover" autoplay playsinline></video>
+                        <canvas id="cameraCanvas" class="hidden"></canvas>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
+                        <button onclick="capturePhoto()" 
+                                class="bg-red-600 text-white px-6 sm:px-8 py-3 rounded-full hover:bg-red-700 transition-colors flex items-center justify-center gap-2 text-sm sm:text-base">
+                            <svg class="icon text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M4,4H7L9,2H15L17,4H20A2,2 0 0,1 22,6V18A2,2 0 0,1 20,20H4A2,2 0 0,1 2,18V6A2,2 0 0,1 4,4M12,7A5,5 0 0,0 7,12A5,5 0 0,0 12,17A5,5 0 0,0 17,12A5,5 0 0,0 12,7M12,9A3,3 0 0,1 15,12A3,3 0 0,1 12,15A3,3 0 0,1 9,12A3,3 0 0,1 12,9Z"/>
+                            </svg>
+                            Ambil Foto
+                        </button>
+                        <button onclick="switchCamera()" 
+                                class="bg-gray-600 text-white px-4 sm:px-6 py-3 rounded-lg hover:bg-gray-700 transition-colors flex items-center justify-center gap-2 text-sm sm:text-base">
+                            <svg class="icon text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12,6V9L16,5L12,1V4A8,8 0 0,0 4,12C4,13.57 4.46,15.03 5.24,16.26L6.7,14.8C6.25,13.97 6,13 6,12A6,6 0 0,1 12,6M18.76,7.74L17.3,9.2C17.74,10.04 18,11 18,12A6,6 0 0,1 12,18V15L8,19L12,23V20A8,8 0 0,0 20,12C20,10.43 19.54,8.97 18.76,7.74Z"/>
+                            </svg>
+                            Ganti Kamera
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PWA Install Prompt -->
+    <div id="installPrompt" class="fixed bottom-4 left-4 right-4 bg-white rounded-xl shadow-2xl p-4 border border-gray-200 install-prompt" style="display: none;">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="bg-indigo-100 p-2 rounded-lg">
+                    <svg class="icon text-indigo-600" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M5,20H19V18H5M19,9H15V3H9V9H5L12,16L19,9Z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-gray-800 text-sm">Install Aplikasi</h3>
+                    <p class="text-xs text-gray-600">Akses lebih mudah dari layar utama</p>
+                </div>
+            </div>
+            <div class="flex gap-2">
+                <button onclick="dismissInstallPrompt()" class="text-gray-500 hover:text-gray-700 px-3 py-1 text-sm">
+                    Nanti
+                </button>
+                <button onclick="installApp()" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors text-sm font-medium">
+                    Install
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let tasks = JSON.parse(localStorage.getItem('tasks')) || [];
+        let selectedFiles = [];
+
+        // DOM Elements
+        const taskForm = document.getElementById('taskForm');
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const selectedFilesDiv = document.getElementById('selectedFiles');
+        const fileList = document.getElementById('fileList');
+        const tasksContainer = document.getElementById('tasksContainer');
+        const taskCount = document.getElementById('taskCount');
+        const searchInput = document.getElementById('searchInput');
+        const subjectFilter = document.getElementById('subjectFilter');
+
+        // PWA Variables
+        let deferredPrompt;
+        const installPrompt = document.getElementById('installPrompt');
+
+        // File Upload Handling
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('dragover');
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('dragover');
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('dragover');
+            const files = Array.from(e.dataTransfer.files);
+            handleFiles(files);
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            const files = Array.from(e.target.files);
+            handleFiles(files);
+        });
+
+        // Camera input handling
+        const cameraInput = document.getElementById('cameraInput');
+        cameraInput.addEventListener('change', (e) => {
+            const files = Array.from(e.target.files);
+            handleFiles(files);
+        });
+
+        function handleFiles(files) {
+            selectedFiles = [...selectedFiles, ...files];
+            displaySelectedFiles();
+        }
+
+        function displaySelectedFiles() {
+            if (selectedFiles.length === 0) {
+                selectedFilesDiv.classList.add('hidden');
+                return;
+            }
+
+            selectedFilesDiv.classList.remove('hidden');
+            fileList.innerHTML = selectedFiles.map((file, index) => `
+                <div class="flex items-center justify-between bg-gray-50 p-3 rounded-lg">
+                    <div class="flex items-center space-x-3">
+                        ${getFileIcon(file.name)}
+                        <div>
+                            <p class="font-medium text-gray-800 text-sm sm:text-base">${file.name}</p>
+                            <p class="text-xs sm:text-sm text-gray-500">${formatFileSize(file.size)}</p>
+                        </div>
+                    </div>
+                    <button type="button" onclick="removeFile(${index})" 
+                            class="text-red-500 hover:text-red-700 p-1">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/>
+                        </svg>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function removeFile(index) {
+            selectedFiles.splice(index, 1);
+            displaySelectedFiles();
+        }
+
+        function getFileIcon(filename) {
+            const ext = filename.split('.').pop().toLowerCase();
+            const icons = {
+                'pdf': '<svg class="icon text-red-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/></svg>',
+                'doc': '<svg class="icon text-blue-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/></svg>',
+                'docx': '<svg class="icon text-blue-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/></svg>',
+                'txt': '<svg class="icon text-gray-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/></svg>',
+                'jpg': '<svg class="icon text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M8.5,13.5L11,16.5L14.5,12L19,18H5M21,19V5C21,3.89 20.1,3 19,3H5A2,2 0 0,0 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19Z"/></svg>',
+                'jpeg': '<svg class="icon text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M8.5,13.5L11,16.5L14.5,12L19,18H5M21,19V5C21,3.89 20.1,3 19,3H5A2,2 0 0,0 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19Z"/></svg>',
+                'png': '<svg class="icon text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M8.5,13.5L11,16.5L14.5,12L19,18H5M21,19V5C21,3.89 20.1,3 19,3H5A2,2 0 0,0 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19Z"/></svg>',
+                'zip': '<svg class="icon text-purple-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14,17H12V15H10V13H12V15H14M14,9H12V7H10V9H12V7H14M20,6H16L14,4H10L8,6H4A2,2 0 0,0 2,8V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V8A2,2 0 0,0 20,6Z"/></svg>',
+                'rar': '<svg class="icon text-purple-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14,17H12V15H10V13H12V15H14M14,9H12V7H10V9H12V7H14M20,6H16L14,4H10L8,6H4A2,2 0 0,0 2,8V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V8A2,2 0 0,0 20,6Z"/></svg>',
+                'ppt': '<svg class="icon text-orange-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/></svg>',
+                'pptx': '<svg class="icon text-orange-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/></svg>',
+                'xls': '<svg class="icon text-green-600" fill="currentColor" viewBox="0 0 24 24"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/></svg>',
+                'xlsx': '<svg class="icon text-green-600" fill="currentColor" viewBox="0 0 24 24"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/></svg>',
+                'mp4': '<svg class="icon text-red-600" fill="currentColor" viewBox="0 0 24 24"><path d="M17,10.5V7A1,1 0 0,0 16,6H4A1,1 0 0,0 3,7V17A1,1 0 0,0 4,18H16A1,1 0 0,0 17,17V13.5L21,17.5V6.5L17,10.5Z"/></svg>',
+                'mp3': '<svg class="icon text-blue-600" fill="currentColor" viewBox="0 0 24 24"><path d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z"/></svg>',
+                'gif': '<svg class="icon text-pink-500" fill="currentColor" viewBox="0 0 24 24"><path d="M8.5,13.5L11,16.5L14.5,12L19,18H5M21,19V5C21,3.89 20.1,3 19,3H5A2,2 0 0,0 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19Z"/></svg>',
+                'svg': '<svg class="icon text-indigo-500" fill="currentColor" viewBox="0 0 24 24"><path d="M8.5,13.5L11,16.5L14.5,12L19,18H5M21,19V5C21,3.89 20.1,3 19,3H5A2,2 0 0,0 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19Z"/></svg>'
+            };
+            return icons[ext] || '<svg class="icon text-gray-400" fill="currentColor" viewBox="0 0 24 24"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/></svg>';
+        }
+
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+
+        // Form Submission
+        taskForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData(taskForm);
+            // Convert files to base64 for storage
+            const filePromises = selectedFiles.map(file => {
+                return new Promise((resolve) => {
+                    const reader = new FileReader();
+                    reader.onload = (e) => {
+                        resolve({
+                            name: file.name,
+                            size: file.size,
+                            type: file.type,
+                            icon: getFileIcon(file.name),
+                            data: e.target.result // base64 data
+                        });
+                    };
+                    reader.readAsDataURL(file);
+                });
+            });
+
+            const filesWithData = await Promise.all(filePromises);
+
+            const task = {
+                id: Date.now(),
+                title: formData.get('taskTitle'),
+                subject: formData.get('taskSubject'),
+                description: formData.get('taskDescription'),
+                files: filesWithData,
+                uploadDate: new Date().toLocaleDateString('id-ID'),
+                uploadTime: new Date().toLocaleTimeString('id-ID')
+            };
+
+            tasks.push(task);
+            localStorage.setItem('tasks', JSON.stringify(tasks));
+            
+            // Reset form
+            taskForm.reset();
+            selectedFiles = [];
+            displaySelectedFiles();
+            
+            // Refresh display
+            displayTasks();
+            updateSubjectFilter();
+            updateTaskCount();
+            
+            // Show success message
+            showNotification('✅ Tugas berhasil disimpan!', 'success');
+        });
+
+        // Display Tasks
+        function displayTasks(filteredTasks = null) {
+            const tasksToShow = filteredTasks || tasks;
+            
+            if (tasksToShow.length === 0) {
+                tasksContainer.innerHTML = `
+                    <div class="text-center py-12 col-span-full">
+                        <div class="text-6xl mb-4">📝</div>
+                        <p class="text-gray-500 text-lg">${filteredTasks ? 'Tidak ada tugas yang cocok' : 'Belum ada tugas yang diupload'}</p>
+                        <p class="text-gray-400 text-sm">${filteredTasks ? 'Coba ubah filter pencarian' : 'Upload tugas pertama Anda di atas!'}</p>
+                    </div>
+                `;
+                return;
+            }
+
+            tasksContainer.innerHTML = tasksToShow.map(task => `
+                <div class="task-card bg-white border border-gray-200 rounded-lg p-4 sm:p-6 shadow-sm">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex-1 min-w-0">
+                            <h3 class="font-semibold text-gray-800 text-base sm:text-lg mb-2 truncate">${task.title}</h3>
+                            <span class="inline-block bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded-full">
+                                ${task.subject}
+                            </span>
+                        </div>
+                        <button onclick="deleteTask(${task.id})" 
+                                class="text-red-500 hover:text-red-700 p-1 ml-2 flex-shrink-0">
+                            <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9,3V4H4V6H5V19A2,2 0 0,0 7,21H17A2,2 0 0,0 19,19V6H20V4H15V3H9M7,6H17V19H7V6M9,8V17H11V8H9M13,8V17H15V8H13Z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    ${task.description ? `<p class="text-gray-600 text-xs sm:text-sm mb-4 line-clamp-2">${task.description}</p>` : ''}
+                    
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center gap-1 mb-2">
+                            <svg class="icon text-gray-400" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/>
+                            </svg>
+                            <p class="text-xs text-gray-500 font-medium">File yang diupload:</p>
+                        </div>
+                        ${task.files.map((file, fileIndex) => `
+                            <div class="flex items-center justify-between bg-gray-50 p-2 rounded text-xs sm:text-sm">
+                                <div class="flex items-center space-x-2 min-w-0 flex-1">
+                                    ${getFileIcon(file.name)}
+                                    <div class="min-w-0 flex-1">
+                                        <p class="text-gray-700 truncate">${file.name}</p>
+                                        <p class="text-gray-400 text-xs">(${formatFileSize(file.size)})</p>
+                                    </div>
+                                </div>
+                                <div class="flex space-x-1 ml-2 flex-shrink-0">
+                                    ${file.type && file.type.startsWith('image/') ? 
+                                        `<button onclick="previewFile(${task.id}, ${fileIndex})" 
+                                                class="text-blue-600 hover:text-blue-800 p-1" title="Lihat">
+                                            <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17M12,4.5C7,4.5 2.73,7.61 1,12C2.73,16.39 7,19.5 12,19.5C17,19.5 21.27,16.39 23,12C21.27,7.61 17,4.5 12,4.5Z"/>
+                                            </svg>
+                                        </button>` : ''}
+                                    <button onclick="downloadFile(${task.id}, ${fileIndex})" 
+                                            class="text-green-600 hover:text-green-800 p-1" title="Download">
+                                        <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M5,20H19V18H5M19,9H15V3H9V9H5L12,16L19,9Z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                    
+                    <div class="text-xs text-gray-400 border-t pt-3 flex items-center gap-3">
+                        <div class="flex items-center gap-1">
+                            <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M5,7H19V5H5V7Z"/>
+                            </svg>
+                            <span>${task.uploadDate}</span>
+                        </div>
+                        <div class="flex items-center gap-1">
+                            <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M16.2,16.2L11,13V7H12.5V12.2L17,14.9L16.2,16.2Z"/>
+                            </svg>
+                            <span>${task.uploadTime}</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Delete Task
+        function deleteTask(taskId) {
+            // Create custom confirmation modal instead of browser confirm
+            const confirmModal = document.createElement('div');
+            confirmModal.className = 'fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4';
+            confirmModal.innerHTML = `
+                <div class="bg-white rounded-xl p-6 max-w-sm w-full">
+                    <div class="text-center">
+                        <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-red-100 mb-4">
+                            <svg class="h-6 w-6 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9,3V4H4V6H5V19A2,2 0 0,0 7,21H17A2,2 0 0,0 19,19V6H20V4H15V3H9M7,6H17V19H7V6M9,8V17H11V8H9M13,8V17H15V8H13Z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-medium text-gray-900 mb-2">Hapus Tugas</h3>
+                        <p class="text-sm text-gray-500 mb-6">Apakah Anda yakin ingin menghapus tugas ini? Tindakan ini tidak dapat dibatalkan.</p>
+                        <div class="flex gap-3">
+                            <button onclick="this.closest('.fixed').remove()" 
+                                    class="flex-1 bg-gray-200 text-gray-800 px-4 py-2 rounded-lg hover:bg-gray-300 transition-colors">
+                                Batal
+                            </button>
+                            <button onclick="confirmDelete(${taskId}); this.closest('.fixed').remove()" 
+                                    class="flex-1 bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors">
+                                Hapus
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(confirmModal);
+        }
+
+        function confirmDelete(taskId) {
+            tasks = tasks.filter(task => task.id !== taskId);
+            localStorage.setItem('tasks', JSON.stringify(tasks));
+            displayTasks();
+            updateSubjectFilter();
+            updateTaskCount();
+            showNotification('🗑️ Tugas berhasil dihapus!', 'info');
+        }
+
+        // Search and Filter
+        searchInput.addEventListener('input', filterTasks);
+        subjectFilter.addEventListener('change', filterTasks);
+
+        function filterTasks() {
+            const searchTerm = searchInput.value.toLowerCase();
+            const selectedSubject = subjectFilter.value;
+            
+            const filtered = tasks.filter(task => {
+                const matchesSearch = task.title.toLowerCase().includes(searchTerm) || 
+                                    task.description.toLowerCase().includes(searchTerm);
+                const matchesSubject = !selectedSubject || task.subject === selectedSubject;
+                return matchesSearch && matchesSubject;
+            });
+            
+            displayTasks(filtered);
+        }
+
+        // Update Subject Filter Options
+        function updateSubjectFilter() {
+            const subjects = [...new Set(tasks.map(task => task.subject))];
+            const currentValue = subjectFilter.value;
+            
+            subjectFilter.innerHTML = '<option value="">Semua Mata Pelajaran</option>' +
+                subjects.map(subject => `<option value="${subject}">${subject}</option>`).join('');
+            
+            if (subjects.includes(currentValue)) {
+                subjectFilter.value = currentValue;
+            }
+        }
+
+        // Update Task Count
+        function updateTaskCount() {
+            taskCount.textContent = tasks.length;
+        }
+
+        // Show Notification
+        function showNotification(message, type = 'success') {
+            const notification = document.createElement('div');
+            const bgColor = type === 'success' ? 'bg-green-500' : 
+                           type === 'error' ? 'bg-red-500' : 'bg-blue-500';
+            notification.className = `fixed top-4 right-4 px-6 py-3 rounded-lg text-white font-medium z-50 ${bgColor}`;
+            notification.textContent = message;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.remove();
+            }, 3000);
+        }
+
+        // Camera functionality
+        let currentStream = null;
+        let currentFacingMode = 'environment'; // 'user' for front camera, 'environment' for back camera
+
+        async function openCameraModal() {
+            const modal = document.getElementById('cameraModal');
+            modal.classList.remove('hidden');
+            
+            try {
+                await startCamera();
+            } catch (error) {
+                console.error('Error accessing camera:', error);
+                showNotification('❌ Tidak dapat mengakses kamera. Pastikan izin kamera sudah diberikan.', 'error');
+                closeCameraModal();
+            }
+        }
+
+        function closeCameraModal() {
+            const modal = document.getElementById('cameraModal');
+            modal.classList.add('hidden');
+            stopCamera();
+        }
+
+        async function startCamera() {
+            const video = document.getElementById('cameraVideo');
+            
+            try {
+                const constraints = {
+                    video: {
+                        facingMode: currentFacingMode,
+                        width: { ideal: 1280 },
+                        height: { ideal: 720 }
+                    }
+                };
+                
+                currentStream = await navigator.mediaDevices.getUserMedia(constraints);
+                video.srcObject = currentStream;
+            } catch (error) {
+                // Fallback to basic video constraints if facingMode is not supported
+                try {
+                    currentStream = await navigator.mediaDevices.getUserMedia({ video: true });
+                    video.srcObject = currentStream;
+                } catch (fallbackError) {
+                    throw fallbackError;
+                }
+            }
+        }
+
+        function stopCamera() {
+            if (currentStream) {
+                currentStream.getTracks().forEach(track => track.stop());
+                currentStream = null;
+            }
+        }
+
+        async function switchCamera() {
+            currentFacingMode = currentFacingMode === 'environment' ? 'user' : 'environment';
+            stopCamera();
+            try {
+                await startCamera();
+            } catch (error) {
+                console.error('Error switching camera:', error);
+                showNotification('❌ Tidak dapat mengganti kamera', 'error');
+            }
+        }
+
+        function capturePhoto() {
+            const video = document.getElementById('cameraVideo');
+            const canvas = document.getElementById('cameraCanvas');
+            const context = canvas.getContext('2d');
+            
+            // Set canvas dimensions to match video
+            canvas.width = video.videoWidth;
+            canvas.height = video.videoHeight;
+            
+            // Draw the video frame to canvas
+            context.drawImage(video, 0, 0, canvas.width, canvas.height);
+            
+            // Convert canvas to blob
+            canvas.toBlob((blob) => {
+                if (blob) {
+                    // Create a file from the blob
+                    const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
+                    const file = new File([blob], `foto-tugas-${timestamp}.jpg`, { type: 'image/jpeg' });
+                    
+                    // Add to selected files
+                    selectedFiles.push(file);
+                    displaySelectedFiles();
+                    
+                    // Close camera modal
+                    closeCameraModal();
+                    
+                    showNotification('📷 Foto berhasil diambil!', 'success');
+                }
+            }, 'image/jpeg', 0.8);
+        }
+
+        // Download and Preview Functions
+        function downloadFile(taskId, fileIndex) {
+            const task = tasks.find(t => t.id === taskId);
+            if (!task || !task.files[fileIndex]) {
+                showNotification('❌ File tidak ditemukan', 'error');
+                return;
+            }
+
+            const file = task.files[fileIndex];
+            
+            // Convert base64 to blob
+            const byteCharacters = atob(file.data.split(',')[1]);
+            const byteNumbers = new Array(byteCharacters.length);
+            for (let i = 0; i < byteCharacters.length; i++) {
+                byteNumbers[i] = byteCharacters.charCodeAt(i);
+            }
+            const byteArray = new Uint8Array(byteNumbers);
+            const blob = new Blob([byteArray], { type: file.type });
+
+            // Create download link
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = file.name;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            showNotification('💾 File berhasil didownload!', 'success');
+        }
+
+        function previewFile(taskId, fileIndex) {
+            const task = tasks.find(t => t.id === taskId);
+            if (!task || !task.files[fileIndex]) {
+                showNotification('❌ File tidak ditemukan', 'error');
+                return;
+            }
+
+            const file = task.files[fileIndex];
+            const modal = document.getElementById('previewModal');
+            const previewTitle = document.getElementById('previewTitle');
+            const previewImage = document.getElementById('previewImage');
+            const previewError = document.getElementById('previewError');
+
+            previewTitle.textContent = `Preview: ${file.name}`;
+            
+            if (file.type && file.type.startsWith('image/')) {
+                previewImage.src = file.data;
+                previewImage.style.display = 'block';
+                previewError.style.display = 'none';
+                
+                // Add click to fullscreen
+                previewImage.onclick = openFullscreenModal;
+                previewImage.style.cursor = 'pointer';
+                previewImage.title = 'Klik untuk fullscreen';
+            } else {
+                previewImage.style.display = 'none';
+                previewError.style.display = 'block';
+            }
+
+            modal.classList.remove('hidden');
+        }
+
+        function closePreviewModal() {
+            const modal = document.getElementById('previewModal');
+            modal.classList.add('hidden');
+            
+            // Clear image src to free memory
+            const previewImage = document.getElementById('previewImage');
+            previewImage.src = '';
+            previewImage.onclick = null;
+        }
+
+        // Fullscreen Modal Functions
+        let currentZoom = 1;
+        let isDragging = false;
+        let startX, startY, scrollLeft, scrollTop;
+
+        function openFullscreenModal() {
+            const previewImage = document.getElementById('previewImage');
+            const fullscreenModal = document.getElementById('fullscreenModal');
+            const fullscreenImage = document.getElementById('fullscreenImage');
+            
+            if (previewImage.src) {
+                fullscreenImage.src = previewImage.src;
+                fullscreenModal.classList.remove('hidden');
+                resetZoom();
+                setupDragToScroll();
+            }
+        }
+
+        function closeFullscreenModal() {
+            const fullscreenModal = document.getElementById('fullscreenModal');
+            const fullscreenImage = document.getElementById('fullscreenImage');
+            
+            fullscreenModal.classList.add('hidden');
+            fullscreenImage.src = '';
+            currentZoom = 1;
+        }
+
+        function zoomIn() {
+            currentZoom = Math.min(currentZoom * 1.2, 5);
+            applyZoom();
+        }
+
+        function zoomOut() {
+            currentZoom = Math.max(currentZoom / 1.2, 0.5);
+            applyZoom();
+        }
+
+        function resetZoom() {
+            currentZoom = 1;
+            applyZoom();
+        }
+
+        function applyZoom() {
+            const fullscreenImage = document.getElementById('fullscreenImage');
+            fullscreenImage.style.transform = `scale(${currentZoom})`;
+        }
+
+        function setupDragToScroll() {
+            const container = document.getElementById('fullscreenContainer');
+            const image = document.getElementById('fullscreenImage');
+
+            image.addEventListener('mousedown', (e) => {
+                if (currentZoom > 1) {
+                    isDragging = true;
+                    image.style.cursor = 'grabbing';
+                    startX = e.pageX - container.offsetLeft;
+                    startY = e.pageY - container.offsetTop;
+                    scrollLeft = container.scrollLeft;
+                    scrollTop = container.scrollTop;
+                }
+            });
+
+            image.addEventListener('mouseleave', () => {
+                isDragging = false;
+                image.style.cursor = currentZoom > 1 ? 'grab' : 'move';
+            });
+
+            image.addEventListener('mouseup', () => {
+                isDragging = false;
+                image.style.cursor = currentZoom > 1 ? 'grab' : 'move';
+            });
+
+            image.addEventListener('mousemove', (e) => {
+                if (!isDragging || currentZoom <= 1) return;
+                e.preventDefault();
+                const x = e.pageX - container.offsetLeft;
+                const y = e.pageY - container.offsetTop;
+                const walkX = (x - startX) * 2;
+                const walkY = (y - startY) * 2;
+                container.scrollLeft = scrollLeft - walkX;
+                container.scrollTop = scrollTop - walkY;
+            });
+
+            // Touch events for mobile
+            image.addEventListener('touchstart', (e) => {
+                if (currentZoom > 1 && e.touches.length === 1) {
+                    isDragging = true;
+                    const touch = e.touches[0];
+                    startX = touch.pageX - container.offsetLeft;
+                    startY = touch.pageY - container.offsetTop;
+                    scrollLeft = container.scrollLeft;
+                    scrollTop = container.scrollTop;
+                }
+            });
+
+            image.addEventListener('touchmove', (e) => {
+                if (!isDragging || currentZoom <= 1 || e.touches.length !== 1) return;
+                e.preventDefault();
+                const touch = e.touches[0];
+                const x = touch.pageX - container.offsetLeft;
+                const y = touch.pageY - container.offsetTop;
+                const walkX = (x - startX) * 2;
+                const walkY = (y - startY) * 2;
+                container.scrollLeft = scrollLeft - walkX;
+                container.scrollTop = scrollTop - walkY;
+            });
+
+            image.addEventListener('touchend', () => {
+                isDragging = false;
+            });
+
+            // Mouse wheel zoom
+            container.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                if (e.deltaY < 0) {
+                    zoomIn();
+                } else {
+                    zoomOut();
+                }
+            });
+        }
+
+        // PWA Installation Functions
+        function showInstallPrompt() {
+            if (installPrompt && !localStorage.getItem('installPromptDismissed')) {
+                installPrompt.style.display = 'block';
+            }
+        }
+
+        function dismissInstallPrompt() {
+            installPrompt.style.display = 'none';
+            localStorage.setItem('installPromptDismissed', 'true');
+        }
+
+        async function installApp() {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                const { outcome } = await deferredPrompt.userChoice;
+                
+                if (outcome === 'accepted') {
+                    showNotification('🎉 Aplikasi berhasil diinstall!', 'success');
+                    installPrompt.style.display = 'none';
+                } else {
+                    showNotification('ℹ️ Instalasi dibatalkan', 'info');
+                }
+                
+                deferredPrompt = null;
+            }
+        }
+
+        // PWA Event Listeners
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            
+            // Show install prompt after a delay
+            setTimeout(() => {
+                showInstallPrompt();
+            }, 5000);
+        });
+
+        window.addEventListener('appinstalled', () => {
+            installPrompt.style.display = 'none';
+            showNotification('✅ Aplikasi telah terinstall!', 'success');
+            localStorage.setItem('appInstalled', 'true');
+        });
+
+        // Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', async () => {
+                try {
+                    // Create service worker code
+                    const swCode = `
+                        const CACHE_NAME = 'tugas-saya-v1';
+                        const urlsToCache = [
+                            '/',
+                            'https://cdn.tailwindcss.com'
+                        ];
+
+                        self.addEventListener('install', (event) => {
+                            event.waitUntil(
+                                caches.open(CACHE_NAME)
+                                    .then((cache) => {
+                                        return cache.addAll(urlsToCache);
+                                    })
+                            );
+                        });
+
+                        self.addEventListener('fetch', (event) => {
+                            event.respondWith(
+                                caches.match(event.request)
+                                    .then((response) => {
+                                        if (response) {
+                                            return response;
+                                        }
+                                        return fetch(event.request);
+                                    })
+                            );
+                        });
+                    `;
+                    
+                    const blob = new Blob([swCode], { type: 'application/javascript' });
+                    const swUrl = URL.createObjectURL(blob);
+                    
+                    const registration = await navigator.serviceWorker.register(swUrl);
+                    console.log('Service Worker registered successfully:', registration);
+                } catch (error) {
+                    console.log('Service Worker registration failed:', error);
+                }
+            });
+        }
+
+        // Initialize
+        displayTasks();
+        updateSubjectFilter();
+        updateTaskCount();
+
+        // Check if app is already installed
+        if (localStorage.getItem('appInstalled')) {
+            installPrompt.style.display = 'none';
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9920db93f5e0a3ee',t:'MTc2MTA1MDc4Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
